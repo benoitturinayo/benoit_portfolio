@@ -11,6 +11,6 @@ export const certifications = [
   "SQL Associate",
   "Data Analyst Associate",
   "Advanced AI, Machine Learning, and Big Data Analytics",
-  "Advanced Exce",
-  "Power BI",
+  "Advanced Excel for Data analytics",
+  "Power BI For Data analytics",
 ];
